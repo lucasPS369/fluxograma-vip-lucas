@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="fluxograma_desconto_vip-lucas"/>
+        <attribute name="authors" value="lucas.psantos97"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 05:18:52 "/>
+        <attribute name="created" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODVXMTEtMTsyMDI1LTA4LTI2OyIwMjo1Njo0MyAiOzM1NDQ="/>
+        <attribute name="edited" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODVXMTEtMTsyMDI1LTA4LTI2OyIwNToxODo1MiAiOzM7MzY1NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="pr, pf" type="Real" array="False" size=""/>
+            <declare name="user" type="String" array="False" size=""/>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;escreva seu nome&quot;" newline="True"/>
+            <input variable="user"/>
+            <output expression="&quot;escreva o valor do protudo&quot;" newline="True"/>
+            <input variable="pr"/>
+            <output expression="&quot;sua idade&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &lt;= 65 and pr &lt;= 1000">
+                <then>
+                    <assign variable="pf" expression="pr-((10*pr)/100)"/>
+                    <output expression="&quot;o pre&#231;o do protudo e R$&quot;&amp;pr&amp;&quot; mas &quot;&amp;user&amp;&quot; tem &quot;&amp;idade&amp;&quot; anos de idade e pagara no final R$&quot;&amp;pf" newline="True"/>
+                </then>
+                <else>
+                    <output expression="user&amp;&quot; pagara no final R$&quot;&amp;pr" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
